@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Docker Todo</h1>
+    <p class="sub">Frontend: nginx &middot; Backend: FastAPI &middot; Storage: SQLite volume</p>
+
+    <form id="add-form">
+      <input id="new-title" type="text" placeholder="What needs doing?" maxlength="200" autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <p id="error" class="error" hidden></p>
+    <ul id="list"></ul>
+    <p id="empty" class="empty" hidden>No tasks yet. Add one above.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
